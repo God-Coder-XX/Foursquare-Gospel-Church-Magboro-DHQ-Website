@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foursquare Gospel Church · Magboro DHQ</title>
+<meta name="description" content="Replace with a one-line description of your church.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/brand.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img class="mark" src="images/logo_horizontal.png" alt=""><span class="name">Foursquare Gospel Church<small>Magboro District Headquarters</small></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#visit">Visit</a><a href="#watch">Watch</a><a href="#library">Library</a><a href="#learn">Learn</a><a href="#gather">Gather</a><a href="#events">Events</a><a href="#belong">Belong</a><a href="#about">About</a>
+    </nav>
+    <div class="tools">
+      <button class="icon" id="theme" aria-label="Switch light or dark mode"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button class="icon" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <a class="pill give" href="#give">Give</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" aria-roledescription="carousel" aria-label="Highlights">
+  <div class="slide on" data-hue="red" style="--img:url('images/hero-1.jpg');--fb:var(--g-red)">
+    <div class="wrap copy"><span class="tag">Sunday worship</span><h1>Come as you are.</h1><p>Heartfelt worship, relevant teaching and honest friendships.</p>
+    <div class="btns"><a class="pill light" href="#visit">Plan your first visit</a><a class="pill glass" href="#week">See this week</a></div></div>
+  </div>
+  <div class="slide" data-hue="gold" style="--img:url('images/hero-2.jpg');--fb:var(--g-gold)">
+    <div class="wrap copy"><span class="tag">Men's ministry</span><h1>Men who lead.</h1><p>Men growing together in faith, family and purpose.</p>
+    <div class="btns"><a class="pill light" href="#belong">Find your people</a><a class="pill glass" href="#gallery">See the photos</a></div></div>
+  </div>
+  <div class="slide" data-hue="blue" style="--img:url('images/hero-3.jpg');--fb:var(--g-blue)">
+    <div class="wrap copy"><span class="tag">Prayer</span><h1>We will pray with you.</h1><p>Share what is on your heart. Someone will pray with you.</p>
+    <div class="btns"><a class="pill light" href="#prayer">Ask for prayer</a><a class="pill glass" href="#watch">Watch a message</a></div></div>
+  </div>
+  <div class="wrap hero-foot">
+    <p class="addr">Sunday services at 9:00 am · Church address, City</p>
+    <div class="ctrl"><button class="circle" id="prev" aria-label="Previous slide">‹</button><div class="dots" id="dots"></div><button class="circle" id="next" aria-label="Next slide">›</button><button class="circle" id="pause" aria-label="Pause slideshow">❚❚</button></div>
+  </div>
+</section>
+
+<main class="sheet">
+  <section class="wrap welcome" id="about" data-hue="red">
+    <span class="chip">Welcome home</span>
+    <div>
+      <h2 class="big">A home created for you. <span>We are raising <mark>faith-filled people</mark> who serve their city and the world.</span></h2>
+      <div class="btns"><a class="pill dark" href="#visit">Plan your visit</a><a class="link" href="#about">Our story ›</a></div>
+    </div>
+  </section>
+  <div class="wrap">
+    <figure class="photo" style="--img:url('images/sanctuary.jpg')"><figcaption class="chip dim">Sunday worship</figcaption></figure>
+    <ul class="times">
+      <li><b>Sunday worship</b><span>Sundays, 9:00 am</span></li>
+      <li><b>Prayer meeting</b><span>Tuesdays, 6:00 pm</span></li>
+      <li><b>Midweek service</b><span>Wednesdays, 6:00 pm</span></li>
+      <li><b>Online fellowship</b><span>Saturdays, 6:00 pm on Zoom</span></li>
+    </ul>
+  </div>
+
+  <section class="wrap start" id="visit" data-hue="gold">
+    <h2 class="big">Where would you like to start? <span>Choose a way in.</span></h2>
+    <div class="tiles">
+      <a href="#visit"><i style="--img:url('images/tile-visit.jpg')"></i><b>Visit for the first time<em>→</em></b><p>What to expect on your first Sunday.</p></a>
+      <a href="#watch" id="watch"><i style="--img:url('images/tile-watch.jpg')"></i><b>Watch a message<em>→</em></b><p>Every service, live and on demand.</p></a>
+      <a href="#prayer" id="prayer"><i style="--img:url('images/tile-prayer.jpg')"></i><b>Ask for prayer<em>→</em></b><p>Share what is on your heart. We will pray with you.</p></a>
+      <a href="#learn" id="learn"><i style="--img:url('images/tile-word.jpg')"></i><b>Grow in the Word<em>→</em></b><p>Bible studies and teaching, online and in person.</p></a>
+      <a href="#belong" id="belong"><i style="--img:url('images/tile-people.jpg')"></i><b>Find my people<em>→</em></b><p>Ministries, home groups and WhatsApp groups.</p></a>
+      <a href="#give" id="give"><i style="--img:url('images/tile-give.jpg')"></i><b>Give<em>→</em></b><p>Tithes, offerings and projects, from anywhere.</p></a>
+    </div>
+  </section>
+
+  <section class="soft" id="week" data-hue="blue">
+    <div class="wrap">
+      <h2 class="big">This week at church. <span>In person and online.</span></h2>
+      <p class="muted" id="now"></p>
+      <div class="next">
+        <div><span class="chip">● Next gathering</span><h3 id="nextTitle">Sunday Service</h3><p class="muted" id="nextWhen"></p></div>
+        <div class="cd"><strong id="count">–</strong><small>until it starts</small>
+          <div class="btns"><a class="pill dark" href="#watch">Join online</a><a class="pill line" href="#visit">Plan a visit</a></div></div>
+      </div>
+      <div class="days" id="days"></div>
+      <div class="info">
+        <div class="card"><b>Weekly Bible study</b><span class="muted">This week’s topic goes here</span><a class="pill dark" href="#learn">Study this week</a></div>
+        <a class="card" href="#"><b>Online fellowship on Zoom</b><span class="muted">Every Saturday at 6:00 pm</span><em>→</em></a>
+        <a class="card" href="#"><b>Church WhatsApp groups</b><span class="muted">News, prayer and fellowship</span><em>→</em></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap first" data-hue="purple">
+    <div class="panel"><span class="chip">First time here?</span><h2 class="big sm">We would love to meet you.</h2><p class="muted">Whether you worshipped with us in person or joined online, fill in our short guest card. Someone from the welcome team will reach out to you.</p><a class="pill dark" href="#">Fill in the guest card</a></div>
+    <div class="photo tall" style="--img:url('images/welcome.jpg')"></div>
+  </section>
+
+  <section class="wrap gal" id="gallery" data-hue="red">
+    <h2 class="big">Every Sunday tells a story. <span>Worship, prayer and joy through the years.</span></h2>
+    <div class="btns"><a class="pill line" href="#">Instagram</a><a class="pill line" href="#">TikTok</a></div>
+    <div class="grid">
+      <i class="g1" style="--img:url('images/g1.jpg')"></i><i style="--img:url('images/g2.jpg')"></i><i class="g4" style="--img:url('images/g4.jpg')"></i><i style="--img:url('images/g3.jpg')"></i><i class="g5" style="--img:url('images/g5.jpg')"></i><i class="g5" style="--img:url('images/g6.jpg')"></i>
+    </div>
+  </section>
+</main>
+<footer class="wrap foot"><span>© 2026 Foursquare Gospel Church, Magboro DHQ</span><span>Address · Phone · Email</span></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

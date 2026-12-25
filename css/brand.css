@@ -1,0 +1,33 @@
+/* ==========================================================
+   BRAND SYSTEM · four gradients taken from the church logo
+   Cross = red · Dove = gold · Chalice = blue · Crown = purple
+   Each colour has a dark "-a" start and a bright "-b" end,
+   exactly like the squares in the logo. Change them here only.
+   ========================================================== */
+:root{
+  --red-a:#6b1914;  --red-b:#cd1005;  --red-t:#c4120a;
+  --gold-a:#c77b01; --gold-b:#f3b500; --gold-t:#9a5b00;
+  --blue-a:#01366f; --blue-b:#1665bd; --blue-t:#1560b8;
+  --pur-a:#54004d;  --pur-b:#9c0080;  --pur-t:#8d0a7e;
+
+  --g-red:linear-gradient(100deg,var(--red-a),var(--red-b));
+  --g-gold:linear-gradient(100deg,var(--gold-a),var(--gold-b));
+  --g-blue:linear-gradient(100deg,var(--blue-a),var(--blue-b));
+  --g-purple:linear-gradient(100deg,var(--pur-a),var(--pur-b));
+  /* the logo as a thin strip: four squares, four gradients */
+  --g-strip:linear-gradient(90deg,var(--red-a),var(--red-b) 25%,var(--gold-a) 25%,var(--gold-b) 50%,var(--blue-a) 50%,var(--blue-b) 75%,var(--pur-a) 75%,var(--pur-b));
+  /* the blend: all four colours melting together (gold and blue sit opposite, so nothing turns muddy) */
+  --mesh:linear-gradient(rgba(14,6,24,.4),rgba(14,6,24,.4)),radial-gradient(75% 90% at 0% 0%,var(--gold-b),transparent 70%),radial-gradient(75% 90% at 100% 0%,var(--red-b),transparent 70%),radial-gradient(75% 90% at 100% 100%,var(--blue-b),transparent 70%),radial-gradient(75% 90% at 0% 100%,var(--pur-b),transparent 70%),var(--pur-a);
+
+  --gutter:clamp(20px,8vw,150px);
+  --bg:#fff;--fg:#1a1322;--mut:#6b6275;--soft:#f6f3f8;--card:#fff;--line:#e8e2ec;--chip:#efeaf2;
+}
+[data-theme=dark]{
+  --bg:#0d0a14;--fg:#f6f2fa;--mut:#a89fb5;--soft:#120e1b;--card:#1a1425;--line:#2b2338;--chip:#231b30;
+  --red-t:#ff8076;--gold-t:#ffc933;--blue-t:#74b4ff;--pur-t:#e08ada;
+}
+/* Put data-hue="red|gold|blue|purple" on any section or card to re-colour its buttons, links, highlights and accents */
+:root,[data-hue=blue]{--hA:var(--blue-a);--hB:var(--blue-b);--hT:var(--blue-t);--hOn:#fff}
+[data-hue=red]{--hA:var(--red-a);--hB:var(--red-b);--hT:var(--red-t);--hOn:#fff}
+[data-hue=gold]{--hA:var(--gold-a);--hB:var(--gold-b);--hT:var(--gold-t);--hOn:#2a1700}
+[data-hue=purple]{--hA:var(--pur-a);--hB:var(--pur-b);--hT:var(--pur-t);--hOn:#fff}
